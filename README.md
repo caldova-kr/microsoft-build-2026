@@ -2,7 +2,7 @@
 
 Microsoft Build 2026의 주요 세션을 고객·아키텍트 관점에서 정리한 노트입니다.
 
-📖 **사이트**: <https://hellices.github.io/microsoft-build-2026/>
+📖 **사이트**: <https://caldova-kr.github.io/microsoft-build-2026/>
 
 ## Repo layout
 
