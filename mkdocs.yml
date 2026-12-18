@@ -1,8 +1,8 @@
 site_name: Microsoft Build 2026 — Session Notes
 site_description: Customer-oriented session notes from Microsoft Build 2026.
-site_url: https://hellices.github.io/microsoft-build-2026/
-repo_url: https://github.com/hellices/microsoft-build-2026
-repo_name: hellices/microsoft-build-2026
+site_url: https://caldova-kr.github.io/microsoft-build-2026/
+repo_url: https://github.com/caldova-kr/microsoft-build-2026
+repo_name: caldova-kr/microsoft-build-2026
 edit_uri: edit/main/docs/
 
 docs_dir: docs
@@ -10,6 +10,7 @@ site_dir: _site
 
 theme:
   name: material
+  custom_dir: overrides
   language: ko
   font: false   # disable Google Fonts (Roboto); we self-load Pretendard via extra.css
   features:
